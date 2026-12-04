@@ -107,7 +107,7 @@ function renderHome() {
 }
 /* rows that scroll sideways show a soft fade and a small arrow on the side where there is more */
 function hsCheck(box) { const x = $('.hs-x', box); if (!x) return; const max = x.scrollWidth - x.clientWidth; box.classList.toggle('more-l', x.scrollLeft > 6); box.classList.toggle('more-r', x.scrollLeft < max - 6); }
-function hsInit() { $$('.hs').forEach(box => { const x = $('.hs-x', box); if (!x || x.dataset.hs) { hsCheck(box); return; } x.dataset.hs = 1; x.addEventListener('scroll', () => hsCheck(box), { passive: true }); hsCheck(box); }); }
+function hsInit() { $$('.hs').forEach(box => { const x = $('.hs-x', box); if (!x || x.dataset.ready) { hsCheck(box); return; } x.dataset.ready = 1; x.addEventListener('scroll', () => hsCheck(box), { passive: true }); hsCheck(box); }); }
 addEventListener('resize', () => $$('.hs').forEach(hsCheck));
 function renderHomeBody() {
   const c = counts(), cats = S.data.cats.filter(x => c[x.id]), q = S.q.trim().toLowerCase();
@@ -286,7 +286,7 @@ function route(fromTile) {
   if (h === 'app') { if ($('#v-home').innerHTML === '' ) { show('home'); renderHome(); } openApp(); return; }
   closeSheet();
   if (h.startsWith('c-') && cat(h.slice(2))) {
-    if (S.topic !== h.slice(2)) { S.f = { per: 'all', where: 'all', when: 'any' }; S.kind = 'all'; }
+    if (S.topic !== h.slice(2)) { S.f = { per: 'all', where: S.f.where, when: 'any' }; S.kind = 'all'; }   /* the chosen university stays chosen */
     if ($('#v-topic').hidden) S.homeY = scrollY;
     S.topic = h.slice(2); show('topic'); window.scrollTo(0, 0); renderTopic(fromTile); return;
   }
@@ -353,7 +353,7 @@ document.addEventListener('click', e => {
   if (t.closest('[data-copy]')) { const url = location.href; (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(() => toast(T('copied'))).catch(() => toast(url)); return; }
   if (t.closest('[data-app]')) { openApp(); return; }
   const un = t.closest('[data-uni]'); if (un) { S.f.where = S.f.where === un.dataset.uni ? 'all' : un.dataset.uni; store.set('uni', S.f.where); const x = $('.unis').scrollLeft; renderHome(); $('.unis').scrollLeft = x; return; }
-  const hg = t.closest('[data-hs]'); if (hg) { const x = $('.hs-x', hg.closest('.hs')); x.scrollBy({ left: +hg.dataset.hs * x.clientWidth * .7, behavior: 'smooth' }); return; }
+  const hg = t.closest('button[data-hs]'); if (hg) { const x = $('.hs-x', hg.closest('.hs')); x.scrollBy({ left: +hg.dataset.hs * x.clientWidth * .7, behavior: 'smooth' }); return; }
   const gr = t.closest('[data-group]'); if (gr) { S.group = gr.dataset.group; $$('[data-group]').forEach(b => b.setAttribute('aria-pressed', b === gr)); renderHomeBody(); gr.scrollIntoView({ inline: 'nearest', block: 'nearest', behavior: 'smooth' }); return; }
   if (t.closest('[data-clearq]')) { setQ(''); return; }
   const dr = t.closest('[data-drop]');
