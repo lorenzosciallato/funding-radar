@@ -1,0 +1,567 @@
+{
+ "sport": [
+  "img/f/sport-01.jpg",
+  "img/f/sport-02.jpg",
+  "img/f/sport-05.jpg",
+  "img/f/sport-06.jpg",
+  "img/f/sport-07.jpg",
+  "img/f/sport-08.jpg",
+  "img/f/sport-09.jpg",
+  "img/f/sport-11.jpg",
+  "img/f/sport-12.jpg"
+ ],
+ "movimento": [
+  "img/f/movimento-02.jpg",
+  "img/f/movimento-03.jpg",
+  "img/f/movimento-04.jpg",
+  "img/f/movimento-05.jpg",
+  "img/f/movimento-06.jpg",
+  "img/f/movimento-07.jpg",
+  "img/f/movimento-09.jpg",
+  "img/f/movimento-11.jpg"
+ ],
+ "laboratorio": [
+  "img/f/laboratorio-01.jpg",
+  "img/f/laboratorio-05.jpg",
+  "img/f/laboratorio-06.jpg",
+  "img/f/laboratorio-07.jpg",
+  "img/f/laboratorio-08.jpg",
+  "img/f/laboratorio-09.jpg",
+  "img/f/laboratorio-10.jpg",
+  "img/f/laboratorio-11.jpg",
+  "img/f/laboratorio-12.jpg"
+ ],
+ "biblioteca": [
+  "img/f/biblioteca-01.jpg",
+  "img/f/biblioteca-02.jpg",
+  "img/f/biblioteca-05.jpg",
+  "img/f/biblioteca-06.jpg",
+  "img/f/biblioteca-09.jpg",
+  "img/f/biblioteca-10.jpg"
+ ],
+ "aula": [
+  "img/f/aula-01.jpg",
+  "img/f/aula-02.jpg",
+  "img/f/aula-03.jpg",
+  "img/f/aula-04.jpg",
+  "img/f/aula-05.jpg",
+  "img/f/aula-10.jpg",
+  "img/f/aula-11.jpg",
+  "img/f/aula-12.jpg",
+  "img/f/aula-15.jpg"
+ ],
+ "laurea": [
+  "img/f/laurea-01.jpg",
+  "img/f/laurea-02.jpg",
+  "img/f/laurea-03.jpg",
+  "img/f/laurea-05.jpg",
+  "img/f/laurea-09.jpg",
+  "img/f/laurea-11.jpg"
+ ],
+ "dottorato": [
+  "img/f/dottorato-03.jpg",
+  "img/f/dottorato-06.jpg",
+  "img/f/dottorato-07.jpg",
+  "img/f/dottorato-09.jpg",
+  "img/f/dottorato-12.jpg",
+  "img/f/dottorato-13.jpg",
+  "img/f/dottorato-14.jpg",
+  "img/f/dottorato-15.jpg",
+  "img/f/dottorato-16.jpg",
+  "img/f/dottorato-22.jpg"
+ ],
+ "conferenza": [
+  "img/f/conferenza-05.jpg",
+  "img/f/conferenza-06.jpg",
+  "img/f/conferenza-07.jpg",
+  "img/f/conferenza-09.jpg",
+  "img/f/conferenza-12.jpg",
+  "img/f/conferenza-13.jpg",
+  "img/f/conferenza-14.jpg",
+  "img/f/conferenza-15.jpg",
+  "img/f/conferenza-21.jpg"
+ ],
+ "stazione": [
+  "img/f/stazione-01.jpg",
+  "img/f/stazione-02.jpg",
+  "img/f/stazione-03.jpg",
+  "img/f/stazione-04.jpg",
+  "img/f/stazione-05.jpg",
+  "img/f/stazione-06.jpg",
+  "img/f/stazione-07.jpg",
+  "img/f/stazione-09.jpg",
+  "img/f/stazione-10.jpg",
+  "img/f/stazione-11.jpg",
+  "img/f/stazione-13.jpg",
+  "img/f/stazione-20.jpg",
+  "img/f/stazione-21.jpg",
+  "img/f/stazione-22.jpg"
+ ],
+ "viaggio": [
+  "img/f/viaggio-09.jpg",
+  "img/f/viaggio-10.jpg",
+  "img/f/viaggio-19.jpg",
+  "img/f/viaggio-20.jpg",
+  "img/f/viaggio-21.jpg",
+  "img/f/viaggio-22.jpg"
+ ],
+ "ufficio": [
+  "img/f/ufficio-01.jpg",
+  "img/f/ufficio-02.jpg",
+  "img/f/ufficio-05.jpg",
+  "img/f/ufficio-06.jpg",
+  "img/f/ufficio-12.jpg"
+ ],
+ "startup": [
+  "img/f/startup-03.jpg",
+  "img/f/startup-07.jpg",
+  "img/f/startup-09.jpg",
+  "img/f/startup-13.jpg",
+  "img/f/startup-14.jpg",
+  "img/f/startup-15.jpg"
+ ],
+ "workshop": [
+  "img/f/workshop-01.jpg",
+  "img/f/workshop-02.jpg",
+  "img/f/workshop-05.jpg",
+  "img/f/workshop-07.jpg",
+  "img/f/workshop-13.jpg",
+  "img/f/workshop-14.jpg",
+  "img/f/workshop-16.jpg",
+  "img/f/workshop-17.jpg",
+  "img/f/workshop-18.jpg",
+  "img/f/workshop-19.jpg"
+ ],
+ "codice": [
+  "img/f/codice-05.jpg",
+  "img/f/codice-06.jpg",
+  "img/f/codice-09.jpg",
+  "img/f/codice-10.jpg",
+  "img/f/codice-11.jpg",
+  "img/f/codice-16.jpg",
+  "img/f/codice-17.jpg",
+  "img/f/codice-18.jpg",
+  "img/f/codice-21.jpg"
+ ],
+ "robot": [
+  "img/f/robot-06.jpg",
+  "img/f/robot-07.jpg",
+  "img/f/robot-08.jpg",
+  "img/f/robot-10.jpg",
+  "img/f/robot-11.jpg",
+  "img/f/robot-12.jpg"
+ ],
+ "ingegneria": [
+  "img/f/ingegneria-07.jpg",
+  "img/f/ingegneria-08.jpg",
+  "img/f/ingegneria-09.jpg",
+  "img/f/ingegneria-10.jpg",
+  "img/f/ingegneria-11.jpg",
+  "img/f/ingegneria-12.jpg"
+ ],
+ "giovani": [
+  "img/f/giovani-01.jpg",
+  "img/f/giovani-02.jpg",
+  "img/f/giovani-04.jpg",
+  "img/f/giovani-06.jpg",
+  "img/f/giovani-13.jpg",
+  "img/f/giovani-14.jpg",
+  "img/f/giovani-19.jpg"
+ ],
+ "volontari": [
+  "img/f/volontari-07.jpg",
+  "img/f/volontari-09.jpg",
+  "img/f/volontari-10.jpg",
+  "img/f/volontari-11.jpg",
+  "img/f/volontari-12.jpg",
+  "img/f/volontari-14.jpg",
+  "img/f/volontari-15.jpg",
+  "img/f/volontari-17.jpg",
+  "img/f/volontari-22.jpg"
+ ],
+ "inclusione": [
+  "img/f/inclusione-02.jpg",
+  "img/f/inclusione-05.jpg",
+  "img/f/inclusione-07.jpg",
+  "img/f/inclusione-08.jpg",
+  "img/f/inclusione-09.jpg",
+  "img/f/inclusione-10.jpg",
+  "img/f/inclusione-12.jpg",
+  "img/f/inclusione-16.jpg"
+ ],
+ "parlamento": [
+  "img/f/parlamento-01.jpg",
+  "img/f/parlamento-03.jpg",
+  "img/f/parlamento-05.jpg",
+  "img/f/parlamento-06.jpg",
+  "img/f/parlamento-07.jpg",
+  "img/f/parlamento-10.jpg",
+  "img/f/parlamento-11.jpg",
+  "img/f/parlamento-12.jpg"
+ ],
+ "bandiere": [
+  "img/f/bandiere-01.jpg",
+  "img/f/bandiere-02.jpg",
+  "img/f/bandiere-03.jpg",
+  "img/f/bandiere-05.jpg",
+  "img/f/bandiere-14.jpg",
+  "img/f/bandiere-15.jpg",
+  "img/f/bandiere-16.jpg",
+  "img/f/bandiere-19.jpg",
+  "img/f/bandiere-20.jpg",
+  "img/f/bandiere-21.jpg"
+ ],
+ "dibattito": [
+  "img/f/dibattito-08.jpg",
+  "img/f/dibattito-09.jpg",
+  "img/f/dibattito-12.jpg",
+  "img/f/dibattito-14.jpg",
+  "img/f/dibattito-15.jpg",
+  "img/f/dibattito-16.jpg",
+  "img/f/dibattito-17.jpg",
+  "img/f/dibattito-19.jpg",
+  "img/f/dibattito-20.jpg"
+ ],
+ "giustizia": [
+  "img/f/giustizia-01.jpg",
+  "img/f/giustizia-02.jpg",
+  "img/f/giustizia-04.jpg",
+  "img/f/giustizia-12.jpg",
+  "img/f/giustizia-13.jpg",
+  "img/f/giustizia-19.jpg",
+  "img/f/giustizia-22.jpg"
+ ],
+ "ucraina": [
+  "img/f/ucraina-01.jpg",
+  "img/f/ucraina-05.jpg",
+  "img/f/ucraina-06.jpg",
+  "img/f/ucraina-07.jpg",
+  "img/f/ucraina-10.jpg"
+ ],
+ "radio": [
+  "img/f/radio-02.jpg",
+  "img/f/radio-05.jpg",
+  "img/f/radio-06.jpg",
+  "img/f/radio-07.jpg",
+  "img/f/radio-08.jpg",
+  "img/f/radio-09.jpg",
+  "img/f/radio-10.jpg",
+  "img/f/radio-15.jpg",
+  "img/f/radio-16.jpg",
+  "img/f/radio-20.jpg",
+  "img/f/radio-22.jpg"
+ ],
+ "museo": [
+  "img/f/museo-01.jpg",
+  "img/f/museo-02.jpg",
+  "img/f/museo-05.jpg",
+  "img/f/museo-09.jpg",
+  "img/f/museo-13.jpg",
+  "img/f/museo-14.jpg",
+  "img/f/museo-17.jpg",
+  "img/f/museo-20.jpg",
+  "img/f/museo-22.jpg"
+ ],
+ "arte": [
+  "img/f/arte-03.jpg",
+  "img/f/arte-05.jpg",
+  "img/f/arte-06.jpg",
+  "img/f/arte-08.jpg",
+  "img/f/arte-13.jpg",
+  "img/f/arte-15.jpg",
+  "img/f/arte-17.jpg",
+  "img/f/arte-18.jpg"
+ ],
+ "teatro": [
+  "img/f/teatro-07.jpg",
+  "img/f/teatro-08.jpg",
+  "img/f/teatro-09.jpg",
+  "img/f/teatro-18.jpg",
+  "img/f/teatro-20.jpg",
+  "img/f/teatro-21.jpg",
+  "img/f/teatro-22.jpg"
+ ],
+ "musica": [
+  "img/f/musica-01.jpg",
+  "img/f/musica-02.jpg",
+  "img/f/musica-05.jpg",
+  "img/f/musica-06.jpg",
+  "img/f/musica-09.jpg",
+  "img/f/musica-10.jpg",
+  "img/f/musica-12.jpg"
+ ],
+ "libri": [
+  "img/f/libri-01.jpg",
+  "img/f/libri-02.jpg",
+  "img/f/libri-03.jpg",
+  "img/f/libri-04.jpg",
+  "img/f/libri-08.jpg",
+  "img/f/libri-09.jpg",
+  "img/f/libri-11.jpg",
+  "img/f/libri-12.jpg"
+ ],
+ "patrimonio": [
+  "img/f/patrimonio-01.jpg",
+  "img/f/patrimonio-03.jpg",
+  "img/f/patrimonio-04.jpg",
+  "img/f/patrimonio-06.jpg",
+  "img/f/patrimonio-07.jpg",
+  "img/f/patrimonio-08.jpg",
+  "img/f/patrimonio-09.jpg",
+  "img/f/patrimonio-10.jpg",
+  "img/f/patrimonio-11.jpg"
+ ],
+ "architettura": [
+  "img/f/architettura-10.jpg",
+  "img/f/architettura-11.jpg",
+  "img/f/architettura-13.jpg",
+  "img/f/architettura-15.jpg",
+  "img/f/architettura-17.jpg",
+  "img/f/architettura-19.jpg",
+  "img/f/architettura-20.jpg",
+  "img/f/architettura-21.jpg",
+  "img/f/architettura-22.jpg"
+ ],
+ "festival": [
+  "img/f/festival-01.jpg",
+  "img/f/festival-02.jpg",
+  "img/f/festival-04.jpg",
+  "img/f/festival-08.jpg",
+  "img/f/festival-13.jpg",
+  "img/f/festival-14.jpg",
+  "img/f/festival-15.jpg",
+  "img/f/festival-16.jpg",
+  "img/f/festival-18.jpg",
+  "img/f/festival-19.jpg"
+ ],
+ "premio": [
+  "img/f/premio-01.jpg",
+  "img/f/premio-04.jpg",
+  "img/f/premio-10.jpg",
+  "img/f/premio-11.jpg",
+  "img/f/premio-12.jpg",
+  "img/f/premio-15.jpg",
+  "img/f/premio-20.jpg"
+ ],
+ "energia": [
+  "img/f/energia-01.jpg",
+  "img/f/energia-03.jpg",
+  "img/f/energia-04.jpg",
+  "img/f/energia-08.jpg",
+  "img/f/energia-09.jpg",
+  "img/f/energia-15.jpg",
+  "img/f/energia-17.jpg",
+  "img/f/energia-20.jpg",
+  "img/f/energia-22.jpg"
+ ],
+ "campagna": [
+  "img/f/campagna-01.jpg",
+  "img/f/campagna-04.jpg",
+  "img/f/campagna-05.jpg",
+  "img/f/campagna-06.jpg",
+  "img/f/campagna-07.jpg",
+  "img/f/campagna-08.jpg",
+  "img/f/campagna-09.jpg",
+  "img/f/campagna-10.jpg"
+ ],
+ "mare": [
+  "img/f/mare-01.jpg",
+  "img/f/mare-03.jpg",
+  "img/f/mare-04.jpg",
+  "img/f/mare-06.jpg",
+  "img/f/mare-07.jpg",
+  "img/f/mare-08.jpg",
+  "img/f/mare-09.jpg",
+  "img/f/mare-10.jpg",
+  "img/f/mare-12.jpg"
+ ],
+ "salute": [
+  "img/f/salute-02.jpg",
+  "img/f/salute-06.jpg",
+  "img/f/salute-09.jpg",
+  "img/f/salute-10.jpg",
+  "img/f/salute-17.jpg",
+  "img/f/salute-18.jpg",
+  "img/f/salute-19.jpg"
+ ],
+ "scuola": [
+  "img/f/scuola-06.jpg",
+  "img/f/scuola-08.jpg",
+  "img/f/scuola-09.jpg",
+  "img/f/scuola-10.jpg",
+  "img/f/scuola-12.jpg",
+  "img/f/scuola-13.jpg",
+  "img/f/scuola-17.jpg",
+  "img/f/scuola-18.jpg",
+  "img/f/scuola-21.jpg"
+ ],
+ "adulti": [
+  "img/f/adulti-13.jpg"
+ ],
+ "piazza": [
+  "img/f/piazza-01.jpg",
+  "img/f/piazza-02.jpg",
+  "img/f/piazza-03.jpg",
+  "img/f/piazza-04.jpg",
+  "img/f/piazza-08.jpg"
+ ],
+ "comunita": [
+  "img/f/comunita-19.jpg",
+  "img/f/comunita-22.jpg"
+ ],
+ "ponte": [
+  "img/f/ponte-01.jpg",
+  "img/f/ponte-02.jpg",
+  "img/f/ponte-03.jpg",
+  "img/f/ponte-11.jpg",
+  "img/f/ponte-12.jpg"
+ ],
+ "africa": [
+  "img/f/africa-03.jpg",
+  "img/f/africa-05.jpg",
+  "img/f/africa-07.jpg",
+  "img/f/africa-09.jpg",
+  "img/f/africa-10.jpg",
+  "img/f/africa-11.jpg",
+  "img/f/africa-12.jpg"
+ ],
+ "mondo": [
+  "img/f/mondo-02.jpg",
+  "img/f/mondo-09.jpg",
+  "img/f/mondo-10.jpg",
+  "img/f/mondo-12.jpg",
+  "img/f/mondo-16.jpg",
+  "img/f/mondo-17.jpg",
+  "img/f/mondo-19.jpg"
+ ],
+ "palazzo": [
+  "img/f/palazzo-04.jpg",
+  "img/f/palazzo-05.jpg",
+  "img/f/palazzo-07.jpg",
+  "img/f/palazzo-08.jpg",
+  "img/f/palazzo-10.jpg",
+  "img/f/palazzo-11.jpg",
+  "img/f/palazzo-12.jpg"
+ ],
+ "soldi": [
+  "img/f/soldi-01.jpg",
+  "img/f/soldi-02.jpg",
+  "img/f/soldi-07.jpg",
+  "img/f/soldi-09.jpg",
+  "img/f/soldi-13.jpg",
+  "img/f/soldi-15.jpg"
+ ],
+ "tempo": [
+  "img/f/tempo-02.jpg",
+  "img/f/tempo-03.jpg",
+  "img/f/tempo-04.jpg",
+  "img/f/tempo-13.jpg",
+  "img/f/tempo-16.jpg",
+  "img/f/tempo-18.jpg",
+  "img/f/tempo-19.jpg",
+  "img/f/tempo-20.jpg"
+ ],
+ "campus": [
+  "img/f/campus-03.jpg",
+  "img/f/campus-05.jpg",
+  "img/f/campus-07.jpg",
+  "img/f/campus-08.jpg",
+  "img/f/campus-09.jpg",
+  "img/f/campus-10.jpg",
+  "img/f/campus-13.jpg",
+  "img/f/campus-14.jpg",
+  "img/f/campus-15.jpg",
+  "img/f/campus-17.jpg",
+  "img/f/campus-18.jpg",
+  "img/f/campus-22.jpg"
+ ],
+ "mentore": [
+  "img/f/mentore-01.jpg",
+  "img/f/mentore-11.jpg",
+  "img/f/mentore-12.jpg",
+  "img/f/mentore-22.jpg"
+ ],
+ "aiuto": [
+  "img/f/aiuto-02.jpg",
+  "img/f/aiuto-04.jpg",
+  "img/f/aiuto-07.jpg",
+  "img/f/aiuto-09.jpg",
+  "img/f/aiuto-10.jpg",
+  "img/f/aiuto-11.jpg"
+ ],
+ "lingue": [
+  "img/f/lingue-05.jpg",
+  "img/f/lingue-08.jpg",
+  "img/f/lingue-10.jpg",
+  "img/f/lingue-13.jpg",
+  "img/f/lingue-17.jpg",
+  "img/f/lingue-18.jpg",
+  "img/f/lingue-19.jpg",
+  "img/f/lingue-20.jpg",
+  "img/f/lingue-21.jpg"
+ ],
+ "italia": [
+  "img/f/italia-01.jpg",
+  "img/f/italia-02.jpg",
+  "img/f/italia-03.jpg",
+  "img/f/italia-04.jpg",
+  "img/f/italia-12.jpg"
+ ],
+ "germania": [
+  "img/f/germania-01.jpg",
+  "img/f/germania-02.jpg",
+  "img/f/germania-03.jpg",
+  "img/f/germania-05.jpg",
+  "img/f/germania-06.jpg",
+  "img/f/germania-07.jpg",
+  "img/f/germania-10.jpg",
+  "img/f/germania-11.jpg"
+ ],
+ "francia": [
+  "img/f/francia-01.jpg",
+  "img/f/francia-02.jpg",
+  "img/f/francia-07.jpg",
+  "img/f/francia-08.jpg",
+  "img/f/francia-11.jpg"
+ ],
+ "grecia": [
+  "img/f/grecia-01.jpg",
+  "img/f/grecia-02.jpg",
+  "img/f/grecia-03.jpg",
+  "img/f/grecia-09.jpg",
+  "img/f/grecia-10.jpg",
+  "img/f/grecia-12.jpg"
+ ],
+ "bulgaria": [
+  "img/f/bulgaria-01.jpg",
+  "img/f/bulgaria-02.jpg",
+  "img/f/bulgaria-05.jpg",
+  "img/f/bulgaria-07.jpg",
+  "img/f/bulgaria-08.jpg",
+  "img/f/bulgaria-12.jpg"
+ ],
+ "lituania": [
+  "img/f/lituania-01.jpg",
+  "img/f/lituania-03.jpg",
+  "img/f/lituania-04.jpg",
+  "img/f/lituania-07.jpg",
+  "img/f/lituania-08.jpg",
+  "img/f/lituania-09.jpg",
+  "img/f/lituania-10.jpg"
+ ],
+ "polonia": [
+  "img/f/polonia-02.jpg",
+  "img/f/polonia-04.jpg",
+  "img/f/polonia-05.jpg",
+  "img/f/polonia-09.jpg",
+  "img/f/polonia-10.jpg"
+ ],
+ "spagna": [
+  "img/f/spagna-01.jpg",
+  "img/f/spagna-02.jpg",
+  "img/f/spagna-03.jpg",
+  "img/f/spagna-07.jpg",
+  "img/f/spagna-09.jpg",
+  "img/f/spagna-12.jpg"
+ ]
+}
